@@ -1,3 +1,7 @@
 .env
 .env.*
 !.env.example
+worker.env
+lead-config.php
+lead-rate.json
+lead-queue.sqlite*
